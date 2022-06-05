@@ -29,6 +29,8 @@
 ### Selected concept
 Concept 2
 
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group12repo/c6d23b9d5a4c73ef977cf55135550521107b1447/IMG_20220605_120714.jpg" width=400 height=500>
+
 
 ### 2.3 Functional Clustering
 <img src="https://github.com/A-division-2021-22/Group12repo/blob/main/Functional%20Clustering.jpg" width=800 height=600>
