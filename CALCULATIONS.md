@@ -28,7 +28,7 @@ Torque=Force*radius
 T=63.72*5
 T=32.48kg-cm.
 
-Required motor=DC motor.
+**Required motor=DC motor.**
 
 **2** **12cm short steel like strings**
 
