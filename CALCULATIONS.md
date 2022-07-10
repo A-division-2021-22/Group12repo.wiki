@@ -44,7 +44,7 @@ Force=Mass*gravity
 F=105.36*9.8
 F=1032N.
 
-**2.1** **14cm long steel like strings**
+**3** **14cm long steel like strings**
 
 Volume=length*breadth
 V=14*1
