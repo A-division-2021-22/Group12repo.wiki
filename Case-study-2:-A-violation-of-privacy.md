@@ -16,7 +16,7 @@ How does Marcus determine how much of the user's information should be shared wi
 
 **ANSWERS **
 
-Member 1(Roll.no 112)
+**Member 1(Roll.no 112)**
 
 1. The dilemma is that whether to provide marketing department with customer-specific info or to restrict the required information within themselves i.e., their app development team prior to privacy of customers and their health status.
 
