@@ -41,4 +41,16 @@ Solution(2)=As the app is made and developed by Marcus himself , he can choose t
 ### Preferable Solution:- 
 I personally choose solution(1). As the business and making money is also important to the company alongside respecting one's privacy. By sharing some general information of app users without sharing more personal things(like their personal medicines and appointments) so that marketing team generate general ads by viewing common available customer information about users.
 It refers to the Cannon 1 and Cannon 4 referendum.
+
+
+### Member 3(rollno 119)
+### Ethical Dilemma:
+The ethical dilemma in this case is that the marketing department requests for customer information for marketing benefits but the app developer feels responsible for the privacy violation of the user even though he is a part of the company.
+
+### Possible Solutions:
+1) The app developer can make a secure app which can be held using users password for security.
+2) The marketing department can earn through ads running on the app and not violating the user's privacy.
+
+### Preferable Solution:
+I prefer the 1) solution for this case study because in my point of view developing a secure app is one of the best solution in this case.Where the user can navigate his/her information through secure password. The app can be secure like google. In this case the marketing team can earn precisely while not violating user's privacy.
  
