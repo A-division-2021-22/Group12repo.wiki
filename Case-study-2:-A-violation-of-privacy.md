@@ -28,3 +28,17 @@ SOLN(2):-
           Conduct a moral test to look upon to professional ethic codes and observe that how does it affects both user's and company's status.
 
 3. I prefer SOLN(1). The reasons behind it are even though he's an app developer and involved with marketing sector of the company tracking user's privacy could harm both user's and company's fundamentals and company or app may loose their trust from users linked with them if they get to know about it. So it's better to act morally and professionally. It belongs to the Cannon 1 referendum
+
+### Member 2(Roll No.148)
+### Ethical Dilemma:- 
+ Marcus is in great confusion that will it ok to give the personal information of users regarding their medications and appointments etc.. of users of his app to the marketing team. In the business or marketing perspective it is ok to share the info , but according to personal or personal ethics Marcus don't want to share the privacy of his app users.
+
+### Possible Solutions:-
+Solution(1)=One of the solution could be that Marcus can share the general information of the users like just basic names , contact number but not his/her medications or appointments and some personal things to the marketing team and the marketing team can generate ads on the general basis but not with respect to personal things. By this way it can generate revenue also by showing general ads.
+
+Solution(2)=As the app is made and developed by Marcus himself , he can choose to not to share the any information regarding his app users to the marketing team, it will also satisfy he personal ethics.
+
+### Preferable Solution:- 
+I personally choose solution(1). As the business and making money is also important to the company alongside respecting one's privacy. By sharing some general information of app users without sharing more personal things(like their personal medicines and appointments) so that marketing team generate general ads by viewing common available customer information about users.
+It refers to the Cannon 1 and Cannon 4 referendum.
+ 
