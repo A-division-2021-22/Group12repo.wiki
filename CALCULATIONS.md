@@ -4,59 +4,78 @@ Calculations of the mechanisms involved in the datum w.r.t to the related parame
 
 |Sl.no|Materials|Role|
 |-----|---------|----|
-|1|PVC pipe|Supportive framework|
-|2|Steel like strings|Moving mechanism|
+|1|Aluminium stand| Supportive framework|
+|2|Mild-steel like strings(small)| Short string|
+|3|Mild-steel string(long)|Long attached|
+|4|Mild-steel string| Opening/closing string| 
 
 
 
 
-**1**.  **2 foot PVC pipe (60 cms approximately)**
+**1**.  **2.5 foot aluminium stand (76 cm's approximately)**
 
 Volume=3.14*r*r*h
-V=3.14*5*5*60
-V=4712.38cm(centimetric-cube).
+V=3.14*3.2*3.2*76
+V=2443.67cm(centimetric-cube).
 
 Mass=density*volume
-M=1.38*4712
-M=6.503KG.
+M=2.70*2443.67
+M=6.597KG.
 
 Force=mass*gravity
-F=6.503*9.8
-F=63.72N
+F=6.597*9.8
+F=64.66N
 
 Torque=Force*radius
-T=63.72*5
-T=32.48kg-cm.
+T=64.66*3.2  
+T=35.98kg-cm.
 
 **Required motor=DC motor.**
 
-**2** **12cm short steel like strings**
+**2** **12cm short mild-steel  strings**
 
 Volume=length*breadth
-V=12*1
-V=12cm(centimetric cube).
+V=12.5*0.5
+V=6.25cm(centimetric cube).
 
 Mass=Density*volume
-M=8.78*12
-M=105.36gms.
+M=7.85*6.25
+M=49.06gms.
 
 Force=Mass*gravity
-F=105.36*9.8
-F=1032N.
+F=49.06*9.8
+F=480.78N.
 
-**3** **14cm long steel like strings**
+**3** **28cm long mild-steel strings**
 
 Volume=length*breadth
-V=14*1
+V=28*0.5
 V=14cm(centimetric cube).
 
 Mass=Density*volume
-M=8.78*14
-M=125.92gms.
+M=7.85*14
+M=109.92gms.
 
 Force=Mass*gravity
-F=125.92*9.8
-F=1204N.
+F=109.92*9.8
+F=1078N.
+
+
+
+**4   Mild steel string(36cm opening/closing mechanism)**
+
+Volume=length*breadth
+V=36*0.5
+V=18cm(centimetric cube)
+
+Mass=Density*volume
+M=7.85*18
+M=141.3gms.
+
+Force=Mass*gravity
+F=141.3*9.8
+F=1384.74N.
+
 
 
 
