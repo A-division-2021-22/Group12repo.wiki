@@ -12,7 +12,7 @@ Calculations of the mechanisms involved in the datum w.r.t to the related parame
 
 
 
-**1**.  **2.5 foot aluminium stand (76 cm's approximately)**
+**1)**.  **2.5 foot aluminium stand (76 cm's approximately)**
 
 Volume=3.14*r*r*h
 V=3.14*3.2*3.2*76
