@@ -32,7 +32,7 @@ T=35.98kg-cm.
 
 **Required motor=DC motor.**
 
-**2** **12cm short mild-steel  strings**
+**2)** **12cm short mild-steel  strings**
 
 Volume=length*breadth
 V=12.5*0.5
@@ -46,7 +46,7 @@ Force=Mass*gravity
 F=49.06*9.8
 F=480.78N.
 
-**3** **28cm long mild-steel strings**
+**3)** **28cm long mild-steel strings**
 
 Volume=length*breadth
 V=28*0.5
@@ -62,7 +62,7 @@ F=1078N.
 
 
 
-**4   Mild steel string(36cm opening/closing mechanism)**
+**4)  Mild steel string(36cm opening/closing mechanism)**
 
 Volume=length*breadth
 V=36*0.5
