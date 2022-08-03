@@ -76,6 +76,10 @@ Force=Mass*gravity
 F=141.3*9.8
 F=1384.74N.
 
+## From the calculations we come to a conclusion that we require an 1A @12V,1 dc motor
+12 V
+|--|
+
 
 
 
