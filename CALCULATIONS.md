@@ -79,6 +79,12 @@ F=1384.74N.
 ## From the calculations we come to a conclusion that we require an 1A @12V,1 dc motor
 12 V
 |--|
+|DC motor= 1|
+|300mA*1|
+|300mA|
+|Factor of saftey = 1.5|
+|300mA*1.5 = 450mA|
+|450 mA@12V = 1A@12V|
 
 
 
